@@ -1,0 +1,3 @@
+[submodule "lua-proto-squids"]
+	path = lua-proto-squids
+	url = git@github.com:zafuzi/lua-proto-squids

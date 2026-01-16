@@ -1,0 +1,37 @@
+## Interface: 120001,110207,11508
+## Title: Cultivation
+## Category: Roleplay
+## Notes: Condense your core, survive the wilds, master arts, reach the peak. 0.0.1 - Alpha
+## Author: Zafuzi
+## Version: 0.0.6
+## X-Curse-Project-ID: 1425891
+## IconTexture: Interface\AddOns\Cultivation\assets\logo
+## SavedVariables:
+## SavedVariablesPerCharacter: CultivationDB, CultivationCharDB
+
+# LIB
+lib/_globals/auras.lua
+lib/_globals/colors.lua
+lib/_globals/defaults.lua
+lib/_globals/fonts.lua
+lib/_globals/icons.lua
+lib/_globals/textures.lua
+lib/utils.lua
+lib/db.lua
+lib/gui.lua
+# END LIB
+
+# state
+controllers/hunger.lua
+controllers/thirst.lua
+controllers/cultivation.lua
+
+# UI
+views/HungerMeter.lua
+views/ThirstMeter.lua
+views/CultivationMeter.lua
+views/Meters.lua
+views/DebugPanel.lua
+
+# Keep on bottom
+Core.lua
